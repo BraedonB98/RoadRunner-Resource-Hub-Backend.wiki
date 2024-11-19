@@ -1,48 +1,48 @@
 # User based Schemas
-Students
-Alumni
-Faculty
-Staff
-Industry Contact
+- Students
+- Alumni
+- Faculty
+- Staff
+- Industry Contact
 
 #Sub-User Schemas
-Portfolio
-Resumes
-Attendance
-Skill
+- Portfolio
+- Resumes
+- Attendance
+- Skill
 
 # Career Objects
-Job
-Experiential Learning
-Internship
-Employer/Industry Partner
-Company
-Application
-Interview
-Mentorship
+- Job
+- Experiential Learning
+- Internship
+- Employer/Industry Partner
+- Company
+- Application
+- Interview
+- Mentorship
 
 # Extra Curricular Objects
-Club
+- Club
 
 #Event Objects
-Event
-Career Fair
-Workshop
+- Event
+- Career Fair
+- Workshop
 
 #Academic Objects
-Department
-Course
-Research 
-Exam
+- Department
+- Course
+- Research 
+- Exam
 
 #Resource Objects
-Internal-Resource
-External-Resource
+- Internal-Resource
+- External-Resource
 
 #Campus Organization Objects
-Campus
-Building
-Classroom
+- Campus
+- Building
+- Classroom
 
 #Analytics
-Custom Reports
+- Custom Reports
