@@ -8,7 +8,7 @@ password: Password \
 studentAccount: Student: mongoose.ObjectID \
 facultyAccount: Faculty: mongoose.ObjectID \
 alumniAccount: Alumni: mongoose.ObjectID \
-staffAccount: Staff:mongoose.ObjectID \
+staffAccount: Staff: mongoose.ObjectID \
 partnerAccount: Partner: mongoose.ObjectID \
 }
 
