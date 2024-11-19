@@ -1,5 +1,5 @@
 # Object
-{
+{ \
 name: String \
 imageUrl: String \
 email: String \
