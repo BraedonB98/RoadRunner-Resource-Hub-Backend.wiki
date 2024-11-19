@@ -5,7 +5,7 @@
 - Staff
 - Industry Contact
 
-#Sub-User Schemas
+# Sub-User Schemas
 - Portfolio
 - Resumes
 - Attendance
