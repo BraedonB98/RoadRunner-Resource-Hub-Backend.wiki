@@ -24,25 +24,25 @@
 # Extra Curricular Objects
 - Club
 
-#Event Objects
+# Event Objects
 - Event
 - Career Fair
 - Workshop
 
-#Academic Objects
+# Academic Objects
 - Department
 - Course
 - Research 
 - Exam
 
-#Resource Objects
+# Resource Objects
 - Internal-Resource
 - External-Resource
 
-#Campus Organization Objects
+# Campus Organization Objects
 - Campus
 - Building
 - Classroom
 
-#Analytics
+# Analytics
 - Custom Reports
