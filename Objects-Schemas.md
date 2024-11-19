@@ -1,5 +1,5 @@
 # User based Schemas
-- [User] (https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/User-Schema) 
+- [User](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/User-Schema) 
 - Students
 - Alumni
 - Faculty
