@@ -7,8 +7,8 @@
    schools:[[Schools](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/School-Schema): mongoose.ObjectID] \
    departments: [[Department](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Department-Schema): mongoose.ObjectID]
    advisorFor: [[Students](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Student-Schema): mongoose.ObjectID] \
-   createdResources:[[Resource](): mongoose.ObjectID] \
-   createdEvents:[[Event](): mongoose.ObjectID] \
+   createdResources:[[Resource](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Resource-Schema): mongoose.ObjectID] \
+   createdEvents:[[Event](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Event-Schema): mongoose.ObjectID] \
 } 
 
 # Methods
