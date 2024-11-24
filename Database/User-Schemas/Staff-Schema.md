@@ -4,11 +4,11 @@
    schoolStaffID: String{Valid if: 90xxxxxxx} \
    address: Location {Valid if: type = location} \
    permanentAddress: Location {Valid if: type = location} \
-   schools:[Schools: mongoose.ObjectID] \
-   departments: [Department: mongoose.ObjectID]
-   advisorFor: [Students: mongoose.ObjectID] \
-   createdResources:[Resource: mongoose.ObjectID] \
-   createdEvents:[Event: mongoose.ObjectID] \
+   schools:[[Schools](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/School-Schema): mongoose.ObjectID] \
+   departments: [[Department](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Department-Schema): mongoose.ObjectID]
+   advisorFor: [[Students](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Student-Schema): mongoose.ObjectID] \
+   createdResources:[[Resource](): mongoose.ObjectID] \
+   createdEvents:[[Event](): mongoose.ObjectID] \
 } 
 
 # Methods
