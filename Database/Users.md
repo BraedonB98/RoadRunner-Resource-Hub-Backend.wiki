@@ -10,5 +10,5 @@
 - [Staff Schema](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Admin-Schema)
     Staff Schema is for administrative/non teaching employees, allowing them to post things like upcoming career events, look up students for advising, and contact Industry Partners
 - [Industry Partner Schema](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Admin-Schema)
-    The Industry Partner Schemas are for users that have builts a relationship with MSU denver as employers, internship supervisors, ext. Allowing them to create postings and access students resumes who have that information selected to be public. 
+    The Industry Partner Schemas are for users that have built a relationship with MSU denver as employers, internship supervisors, ext. Allowing them to create postings and access students resumes who have that information selected to be public. 
 
