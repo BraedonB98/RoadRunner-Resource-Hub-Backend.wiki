@@ -1,6 +1,5 @@
 # Object
 { 
-   username: String \
    schoolStudentID: String{Valid if: 90xxxxxxx} \
    birthday: Date{Valid if: type=Date} \
    address: Location {Valid if: type = location} \
