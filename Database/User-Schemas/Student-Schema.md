@@ -45,6 +45,6 @@
   preferences: { \
     notifications: { type: Boolean },//expand this later to time, email, phone, ext \
   }, \
-}); \
+} \
  \
 # Methods
