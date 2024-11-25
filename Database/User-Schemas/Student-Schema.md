@@ -1,22 +1,50 @@
 # Object
 { 
-   username: String \
-   schoolStudentID: String{Valid if: 90xxxxxxx} \
-   birthday: Date{Valid if: type=Date} \
-   address: Location {Valid if: type = location} \
-   permanentAddress: Location {Valid if: type = location} \
-   alumni: Boolean \
-   Advisors:[Staff: mongoose.ObjectID] \
-   majors:[Majors: mongoose.ObjectID] \
-   minors:[Minors: mongoose.ObjectID] \
-   certificates:[Certificates: mongoose.ObjectID] \
-   schools:[Schools: mongoose.ObjectID] \
-   degreeLevel[DegreeLevel: mongoose.ObjectID] \
-   graduationDate: Date \
-   classLevel[ClassLevel: mongoose.ObjectID] \
-   GPA: String{Valid if: 1<=GPA<=4} \
-   savedResources:[Resource: mongoose.ObjectID] \
-   savedEvents:[Event: mongoose.ObjectID] \
-} 
+  username: { type: String , required: true, unique: true},
+  schoolStudentID: { type: String , required: true},
+  birthdate: { type: Date , required: true},
+  address: { type: String , required: true},
+  permanentAddress: { type: String , required: true},
+  alumni: { type: Boolean , required: true},
+  advisors: [{ type: mongoose.Types.ObjectId, ref: "[Staff](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Staff-Schema)" }],
+  academicDetails: {
+    majors: [{ type: mongoose.Types.ObjectId, ref: "[Major](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Major-Schema)" }],
+    minors: [{ type: mongoose.Types.ObjectId, ref: "[Minor](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Minor-Schema)" }],
+    certificates: [{ type: mongoose.Types.ObjectId, ref: "[Certificate](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Certificate-Schema)" }],
+    schools: [{ type: mongoose.Types.ObjectId, ref: "[School](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/School-Schema)" }],
+    degreeLevel: { type: mongoose.Types.ObjectId, ref: "[DegreeLevel](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Degree-Level-Schema)" },
+    graduationDate: { type: Date },
+    classLevel: { type: mongoose.Types.ObjectId, ref: "[ClassLevel](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Class-Level-Schema)" },
+    GPA: { type: Number },
+  },
+  analytics:{
+    accountCreated: { type: Date , default: Date.now},
+    lastLogin: { type: Date , default: Date.now},
+    lastModified: { type: Date , default: Date.now},
+    //engagement: { type: Number },
+    //careerReadiness: { type: Number },
+    //academicSuccess: { type: Number},
+  },
+  careerProfile:{
+    resumes: [{ type: mongoose.Types.ObjectId, ref: "[Resume](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Resume-Schema)" }],
+    coverLetters: [{ type: mongoose.Types.ObjectId, ref: "[CoverLetter](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Cover-Letter-Schema)" }],
+    portfolio: { type: mongoose.Types.ObjectId, ref: "[Portfolio](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Portfolio-Schema)" },
+    linkedIn: { type: String },
+    personalWebsite: { type: String },
+    github: { type: String },
+    stackOverflow: { type: String },
+    behance: { type: String },
+    dribbble: { type: String },
+    other: { type: String },
+  },
+  dashboard: {
+    resources: [{ type: mongoose.Types.ObjectId, ref: "[Resource]https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Resource-Schema" }],
+    events: [{ type: mongoose.Types.ObjectId, ref: "[Event](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Event-Schema)" }],
+    announcements: [{ type: mongoose.Types.ObjectId, ref: "[Announcement](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Announcement-Schema)" }],
+  },
+  preferences: {
+    notifications: { type: Boolean },//expand this later to time, email, phone, ext
+  },
+});
 
 # Methods
