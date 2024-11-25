@@ -1,6 +1,11 @@
 # Object
 { \
-name: String \
+firstName: String \
+middleName: String \
+lastName: String \
+preferredName: String\
+gender: String\
+pronouns: String\
 imageUrl: String \
 email: String \
 phoneNumber: String \
