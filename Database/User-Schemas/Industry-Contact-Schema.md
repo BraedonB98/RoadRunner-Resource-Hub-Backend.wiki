@@ -3,13 +3,13 @@
 {
   title: { type: String },
   qualifications: [{ type: mongoose.Types.ObjectId, ref: "Qualification" }], //Example: bachelors in accounting, CPA License, ext
-  industry: { type: mongoose.Types.ObjectId, ref: "Industry", required: true }, //Example:Construction, HealthCare,ext
-  employer: { type: mongoose.Types.ObjectId, ref: "Employer", required: true }, //Example: Google, Microsoft, ext
-  address: { type: mongoose.types.ObjectId, ref: "Location" }, \
-  permanentAddress: { type: mongoose.types.ObjectId, ref: "Location" }, \
+  industry: { type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Industry-Schema" title="Industry-Schema">Industry</a>", required: true }, //Example:Construction, HealthCare,ext
+  employer: { type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Employer-Schema" title="Employer-Schema">Employer</a>", required: true }, //Example: Google, Microsoft, ext
+  address: { type: mongoose.types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Location-Schema" title="Location-Schema">Location</a>" }, \
+  permanentAddress: { type: mongoose.types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Location-Schema" title="Location-Schema">Location</a>" }, \
   careerPostings: {
-    internship: [{ type: mongoose.Types.ObjectId, ref: "Internship" }],
-    job: [{ type: mongoose.Types.ObjectId, ref: "Job" }],
+    internship: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Internship-Schema" title="Internship-Schema">Internship</a>" }],
+    job: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Job-Schema" title="Job-Schema">Job</a>" }],
   },
   analytics:{
     accountCreated: { type: Date , default: Date.now},
@@ -20,7 +20,7 @@
       statusChangeDate: { type: Date , default: Date.now},
     },
   },
-  permissions: { type: mongoose.Types.ObjectId, ref: "Permission" },
+  permissions: { type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Permission-Schema" title="Permission-Schema">Permission</a>" },
   preferences: {
     notifications: { type: Boolean },//expand this later to time, email, phone, ext
   },
