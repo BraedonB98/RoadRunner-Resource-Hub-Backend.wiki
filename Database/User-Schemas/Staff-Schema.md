@@ -20,6 +20,10 @@
     accountCreated: { type: Date , default: Date.now}, \
     lastLogin: { type: Date , default: Date.now}, \
     lastModified: { type: Date , default: Date.now}, \
+    status: { \
+      active: { type: Boolean , default: true}, \
+      statusChangeDate: { type: Date , default: Date.now}, \
+    }, \
   }, \
   permissions: { type: mongoose.Types.ObjectId, ref: "Permission" }, \
   dashboard: { \
@@ -37,4 +41,5 @@
 - `GET /:schoolStaffID/preferences` Gets staffs preferences
 - `POST /` Creates staff profile(only allowable by admin) - maybe later allow faculty and staff to "request staff profile to be approved by admin?"
 - `PATCH /:schoolStaffID/` Updates Staff information (Admin, This.staff)
-- `Delete /:schoolStaffID/` - Deletes staff
+- `PATCH /:schoolStaffID/preferences` - Updates staffs preferences 
+- `Delete /:schoolStaffID/` - Deletes staff(or changes status to inactive or terminated)

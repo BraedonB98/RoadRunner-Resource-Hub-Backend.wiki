@@ -24,6 +24,10 @@
     //engagement: { type: Number }, \
     //careerReadiness: { type: Number }, \
     //academicSuccess: { type: Number}, \
+    status: { \
+      active: { type: Boolean , default: true}, \
+      statusChangeDate: { type: Date , default: Date.now}, \
+    }, \
   }, \
   careerProfile:{ \
     resumes: [{ type: mongoose.Types.ObjectId, ref: "[Resume](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Resume-Schema)" }], \
@@ -53,3 +57,5 @@
 - `POST /` - Create a new student
 - `Patch /:schoolStudentID` - Update students information
 - `Patch /:schoolStudentID/preferences` - update students preferences
+- `Patch /:schoolStudentID/graduates` - Change alumni from false to true
+- `Delete /:schoolStudentID/` - Deletes student(or changes status to inactive or terminated)
