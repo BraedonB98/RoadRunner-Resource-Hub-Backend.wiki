@@ -18,7 +18,7 @@ firstName: { type: String , required: true},
   staffAccount: {type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Staff-Schema" title="Staff-Schema">Staff</a>"},
   contactAccount: {type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Industry-Contact-Schema" title="Industry-Contact-Schema">Location</a>"},
 }
-<pre>
+</pre>
 
 # Methods/Controllers (/api/user)
 - `POST /createUser` - creates a new user account, will default to a student account, will require an @msudenver.edu email(!Needs to be implemented)

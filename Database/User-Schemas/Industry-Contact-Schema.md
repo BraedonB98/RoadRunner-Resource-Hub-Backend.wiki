@@ -1,5 +1,5 @@
 # Object
-```
+<pre>
 {
   title: { type: String },
   qualifications: [{ type: mongoose.Types.ObjectId, ref: "Qualification" }], //Example: bachelors in accounting, CPA License, ext
@@ -25,7 +25,7 @@
     notifications: { type: Boolean },//expand this later to time, email, phone, ext
   },
 }
-```
+</pre>
 
 # Methods (/api/user/admin)
 - `GET /:schoolAdminID/` - Gets admins information

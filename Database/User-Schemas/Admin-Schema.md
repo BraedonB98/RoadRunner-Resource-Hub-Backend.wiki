@@ -1,5 +1,5 @@
 # Object 
-```
+<pre>
 { 
   schoolAdminID: { type: String , required: true}, 
   birthdate: { type: Date }, 
@@ -35,7 +35,7 @@
     notifications: { type: Boolean },//expand this later to time, email, phone, ext 
   }, 
 } 
-```
+</pre>
 
 # Methods (/api/user/admin)
 - `GET /:schoolAdminID/` - Gets admins information

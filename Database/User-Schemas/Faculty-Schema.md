@@ -1,5 +1,5 @@
 # Object
-```
+<pre>
 { 
   schoolFacultyID: { type: String , required: true}, 
   birthdate: { type: Date }, 
@@ -37,7 +37,7 @@
     notifications: { type: Boolean },//expand this later to time, email, phone, ext 
   }, 
 } 
-```
+</pre>
 # Methods (/api/user/faculty)
 - `GET /:schoolFacultyID/` - Gets faculty information
 - `GET /:schoolFacultyID/preferences` Gets faculty preferences

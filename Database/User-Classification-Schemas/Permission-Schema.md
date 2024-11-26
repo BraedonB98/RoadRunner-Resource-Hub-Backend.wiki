@@ -1,5 +1,5 @@
 # Object
-```
+<pre>
 {  
   permissionName: { type: String , required: true}, //name of the permission
   permissionDescription: { type: String }, //what the permission allows
@@ -12,6 +12,6 @@
   permissionUpdated: { type: Date , default: Date.now},
   users: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/User-Schema" title="User-Schema">User</a>" }],
 }
-```
+</pre>
 # Methods(/path)
 - `GET /path - Method description`

@@ -36,7 +36,7 @@
     notifications: { type: Boolean },//expand this later to time, email, phone, ext 
   }, 
 }  
-<pre>
+</pre>
 
 # Methods (/api/user/staff)
 - `GET /:schoolStaffID/` - Gets staffs information
