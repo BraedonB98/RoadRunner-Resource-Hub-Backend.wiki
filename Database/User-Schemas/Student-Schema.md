@@ -7,15 +7,15 @@
   address: { type: mongoose.types.ObjectId, ref: "Location" }, 
   permanentAddress: { type: mongoose.types.ObjectId, ref: "Location" }, 
   alumni: { type: Boolean , required: true}, 
-  advisors: [{ type: mongoose.Types.ObjectId, ref: "'<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Staff-Schema" title="Staff-Schema">Staff</a>';" }], 
+  advisors: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Staff-Schema" title="Staff-Schema">Staff</a>" }], 
   academicDetails: { 
-    majors: [{ type: mongoose.Types.ObjectId, ref: "[`Major`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Major-Schema)" }], 
-    minors: [{ type: mongoose.Types.ObjectId, ref: "[`Minor`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Minor-Schema)" }], 
-    certificates: [{ type: mongoose.Types.ObjectId, ref: "[`Certificate`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wikiCertificate-Schema)" }], \
-    schools: [{ type: mongoose.Types.ObjectId, ref: "[`School`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/School-Schema)" }], 
-    degreeLevel: { type: mongoose.Types.ObjectId, ref: "[`DegreeLevel`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wikiDegree-Level-Schema)" }, \
+    majors: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Major-Schema" title="Major-Schema">Major</a>" }], 
+    minors: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Minor-Schema" title="Minor-Schema">Minor</a>" }], 
+    certificates: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Certificate-Schema" title="Certificate-Schema">Certificate</a>)" }], \
+    schools: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/School-Schema" title="School-Schema">School</a>" }], 
+    degreeLevel: { type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Degree-Level-Schema" title="Degree-Level-Schema">Degree-Level</a>" }, \
     graduationDate: { type: Date }, 
-    classLevel: { type: mongoose.Types.ObjectId, ref: "[`ClassLevel`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wikiClass-Level-Schema)" }, \
+    classLevel: { type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Class-Level-Schema" title="Class-Level-Schema">Class-Level</a>" }, \
     GPA: { type: Number }, 
   }, 
   analytics:{ 
@@ -31,9 +31,9 @@
     }, 
   }, 
   careerProfile:{ 
-    resumes: [{ type: mongoose.Types.ObjectId, ref: "[`Resume`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Resume-Schema)" }], 
-    coverLetters: [{ type: mongoose.Types.ObjectId, ref: "[`CoverLetter`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wikiCover-Letter-Schema)" }], \
-    portfolio: { type: mongoose.Types.ObjectId, ref: "[`Portfolio`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Portfolio-Schema ) }, \
+    resumes: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Resume-Schema" title="Resume-Schema">Resume</a>" }], 
+    coverLetters: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Cover-Letter-Schema" title="Cover-Letter-Schema">Cover-Letter</a>" }], \
+    portfolio: { type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Portfolio-Schema" title="Portfolio-Schema">Portfolio</a> }, \
     linkedIn: { type: String }, 
     personalWebsite: { type: String }, 
     github: { type: String }, 
@@ -43,9 +43,9 @@
     other: { type: String }, 
   }, 
   dashboard: { 
-    resources: [{ type: mongoose.Types.ObjectId, ref: "[`Resource`]https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wikiResource-Schema" }], \
-    events: [{ type: mongoose.Types.ObjectId, ref: "[`Event`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Event-Schema)" }], 
-    announcements: [{ type: mongoose.Types.ObjectId, ref: "[`Announcement`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wikiAnnouncement-Schema)" }], \
+    resources: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Resource-Schema" title="Resource-Schema">Resource</a>" }], \
+    events: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Event-Schema" title="Event-Schema">Event</a>" }], 
+    announcements: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Announcement-Schema" title="Announcement-Schema">Announcement</a>" }], \
   }, 
   preferences: { 
     notifications: { type: Boolean },//expand this later to time, email, phone, ext 
