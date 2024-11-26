@@ -4,8 +4,8 @@
   username: { type: String , required: true, unique: true},  
   schoolStudentID: { type: String , required: true}, 
   birthdate: { type: Date , required: true}, 
-  address: { type: mongoose.types.ObjectId, ref: "Location" }, 
-  permanentAddress: { type: mongoose.types.ObjectId, ref: "Location" }, 
+  address: { type: mongoose.types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Location-Schema" title="Location-Schema">Location</a>" }, 
+  permanentAddress: { type: mongoose.types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Location-Schema" title="Location-Schema">Location</a>" }, 
   alumni: { type: Boolean , required: true}, 
   advisors: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Staff-Schema" title="Staff-Schema">Staff</a>" }], 
   academicDetails: { 
