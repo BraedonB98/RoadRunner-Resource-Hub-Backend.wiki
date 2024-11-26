@@ -7,7 +7,7 @@
   address: { type: mongoose.types.ObjectId, ref: "Location" }, 
   permanentAddress: { type: mongoose.types.ObjectId, ref: "Location" }, 
   alumni: { type: Boolean , required: true}, 
-  advisors: [{ type: mongoose.Types.ObjectId, ref: "[`Staff`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Staff-Schema)" }], 
+  advisors: [{ type: mongoose.Types.ObjectId, ref: "([`Staff`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Staff-Schema))" }], 
   academicDetails: { 
     majors: [{ type: mongoose.Types.ObjectId, ref: "[`Major`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Major-Schema)" }], 
     minors: [{ type: mongoose.Types.ObjectId, ref: "[`Minor`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Minor-Schema)" }], 
