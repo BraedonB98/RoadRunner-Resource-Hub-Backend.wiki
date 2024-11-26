@@ -1,4 +1,4 @@
-### RoadRunnerResource Hub Wiki Nav
+### [RoadRunnerResource Hub Wiki Nav](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/)
 <details>
     <summary> <a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/University-Structure">Engagement</a></summary>
     <ul>
