@@ -3,18 +3,18 @@
 { 
   schoolAdminID: { type: String , required: true}, 
   birthdate: { type: Date }, 
-  address: { type: mongoose.types.ObjectId, ref: "Location" },  
-  permanentAddress: { type: mongoose.types.ObjectId, ref: "Location" },  
+  address: { type: mongoose.types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Location-Schema" title="Location-Schema">Location</a>" },  
+  permanentAddress: { type: mongoose.types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Location-Schema" title="Location-Schema">Location</a>" },  
   universityStructure:{ 
-    school: { type: mongoose.Types.ObjectId, ref: "School" }, 
-    department: { type: mongoose.Types.ObjectId, ref: "Department" }, 
+    school: { type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/School-Schema" title="School-Schema">Location</a>" }, 
+    department: { type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Department-Schema" title="Department-Schema">Department</a>" }, 
     title: { type: String }, 
   }, 
   engagementPostings: { 
-    careerFair: [{ type: mongoose.Types.ObjectId, ref: "CareerFair" }], 
-    internship: [{ type: mongoose.Types.ObjectId, ref: "Internship" }], 
-    event: [{ type: mongoose.Types.ObjectId, ref: "Event" }], 
-    resource: [{ type: mongoose.Types.ObjectId, ref: "Resource" }], 
+    careerFair: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Career-Fair-Schema" title="Career-Fair-Schema">Career-Fair</a>" }], 
+    internship: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Internship-Schema" title="Internship-Schema">Internship</a>" }], 
+    event: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Event-Schema" title="Event-Schema">Event</a>" }], 
+    resource: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Resource-Schema" title="Resource-Schema">Resource</a>" }], 
   }, 
   analytics:{ 
     accountCreated: { type: Date , default: Date.now}, 
@@ -25,11 +25,11 @@
       statusChangeDate: { type: Date , default: Date.now}, 
     },  
   }, 
-  permissions: [{ type: mongoose.Types.ObjectId, ref: "Permission" }], 
+  permissions: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Permission-Schema" title="Permission-Schema">Permission</a>" }], 
   dashboard: { 
-    resources: [{ type: mongoose.Types.ObjectId, ref: "Resource" }], 
-    events: [{ type: mongoose.Types.ObjectId, ref: "Event" }], 
-    announcements: [{ type: mongoose.Types.ObjectId, ref: "Announcement" }], 
+    resources: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Resource-Schema" title="Resource-Schema">Resource</a>" }], 
+    events: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Event-Schema" title="Event-Schema">Event</a>" }], 
+    announcements: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Announcement-Schema" title="Announcement-Schema">Announcement</a>" }], 
   }, 
   preferences: { 
     notifications: { type: Boolean },//expand this later to time, email, phone, ext 
