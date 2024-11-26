@@ -1,24 +1,24 @@
 # Object
-```
+<pre>
 { 
-    firstName: String 
-    middleName: String 
-    lastName: String 
-    username: String 
-    preferredName: String
-    gender: String
-    pronouns: String
-    imageUrl: String 
-    email: String 
-    phoneNumber: String 
-    password: Password 
-    studentAccount: [`Student`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Student-Schema): mongoose.ObjectID 
-    facultyAccount: [`Faculty`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Faculty-Schema): mongoose.ObjectID 
-    adminAccount: [`Admin`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Admin-Schema): mongoose.ObjectID 
-    staffAccount: [`Staff`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Staff-Schema): mongoose.ObjectID 
-    contactAccount: [`IndustryPartner`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Industry-Contact-Schema): mongoose.ObjectID 
+firstName: { type: String , required: true},
+  middleName: { type: String },
+  lastName: { type: String , required: true},
+  userName: { type: String , required: true, unique: true},
+  preferredName: { type: String },
+  gender: { type: String },
+  pronouns: { type: String },
+  imageUrl: { type: String },
+  email: { type: String , required: true, unique: true, validate: [isEmail, 'invalid email']},
+  phoneNumber: { type: String , required: true, unique: true, validate: [isMobilePhone, 'invalid phone number']},
+  password: { type: String , required: true, validate: [isStrongPassword, 'password is not strong enough']},
+  studentAccount: {type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Student-Schema" title="Student-Schema">Student</a>"},
+  facultyAccount: {type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Faculty-Schema" title="Faculty-Schema">Faculty</a>"},
+  adminAccount: {type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Admin-Schema" title="Admin-Schema">Admin</a>"},
+  staffAccount: {type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Staff-Schema" title="Staff-Schema">Staff</a>"},
+  contactAccount: {type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Industry-Contact-Schema" title="Industry-Contact-Schema">Location</a>"},
 }
-```
+<pre>
 
 # Methods/Controllers (/api/user)
 - `POST /createUser` - creates a new user account, will default to a student account, will require an @msudenver.edu email(!Needs to be implemented)
