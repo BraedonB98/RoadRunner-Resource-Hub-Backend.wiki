@@ -2,8 +2,8 @@
 {  \
   schoolStaffID: { type: String , required: true}, \
   birthdate: { type: Date }, \
-  address: { type: String }, \
-  permanentAddress: { type: String}, \
+  address: { type: mongoose.types.ObjectId, ref: "Location" }, \
+  permanentAddress: { type: mongoose.types.ObjectId, ref: "Location" }, \
   advisorFor: [{ type: mongoose.Types.ObjectId, ref: "Student" }], \
   universityStructure:{ \
     schools: [{ type: mongoose.Types.ObjectId, ref: "School" }], \

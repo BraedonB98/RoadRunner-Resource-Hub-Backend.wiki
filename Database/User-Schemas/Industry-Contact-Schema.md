@@ -1,11 +1,11 @@
 # Object
 {
   title: { type: String },
-  qualifications: [{ type: mongoose.Types.ObjectId, ref: "Qualification" }], //[Example](## "bachelors in accounting")
-  industry: { type: mongoose.Types.ObjectId, ref: "Industry", required: true },
-  employer: { type: mongoose.Types.ObjectId, ref: "Employer", required: true },
-  address: { type: String },
-  permanentAddress: { type: String},
+  qualifications: [{ type: mongoose.Types.ObjectId, ref: "Qualification" }], //Example: bachelors in accounting, CPA License, ext
+  industry: { type: mongoose.Types.ObjectId, ref: "Industry", required: true }, //Example:Construction, HealthCare,ext
+  employer: { type: mongoose.Types.ObjectId, ref: "Employer", required: true }, //Example: Google, Microsoft, ext
+  address: { type: mongoose.types.ObjectId, ref: "Location" }, \
+  permanentAddress: { type: mongoose.types.ObjectId, ref: "Location" }, \
   careerPostings: {
     internship: [{ type: mongoose.Types.ObjectId, ref: "Internship" }],
     job: [{ type: mongoose.Types.ObjectId, ref: "Job" }],

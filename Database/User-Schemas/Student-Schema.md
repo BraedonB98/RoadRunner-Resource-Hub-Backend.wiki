@@ -3,8 +3,8 @@
   username: { type: String , required: true, unique: true},  \
   schoolStudentID: { type: String , required: true}, \
   birthdate: { type: Date , required: true}, \
-  address: { type: String , required: true}, \
-  permanentAddress: { type: String , required: true}, \
+  address: { type: mongoose.types.ObjectId, ref: "Location" }, \
+  permanentAddress: { type: mongoose.types.ObjectId, ref: "Location" }, \
   alumni: { type: Boolean , required: true}, \
   advisors: [{ type: mongoose.Types.ObjectId, ref: "[Staff](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Staff-Schema)" }], \
   academicDetails: { \
