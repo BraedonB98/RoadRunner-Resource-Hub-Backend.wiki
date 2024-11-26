@@ -2,7 +2,7 @@
 <details>
     <summary> <a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/University-Structure">Engagement</a></summary>
     <ul>
-        <li><header href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Career-Fair-Schema">Career Fair Schema</header></li>
+        <li><a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Career-Fair-Schema">Career Fair Schema</a></li>
         <li><a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Event-Schema">Event Schema</a></li>
         <li><a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Resource-Schema">Resource Schema</a></li>
     </ul>
