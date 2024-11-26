@@ -2,7 +2,7 @@
 <details>
     <summary> <a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Analytics">Analytics</a></summary>
     <ul>
-        <li><a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Custom-Report-Schema">Career Fair Schema</a></li>
+        <li><a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Custom-Report-Schema">Custom Reports Schema</a></li>
     </ul>
 </details>
 <details>
