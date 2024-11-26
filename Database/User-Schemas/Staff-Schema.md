@@ -1,14 +1,40 @@
 # Object
-{ 
-   username: String \
-   schoolStaffID: String{Valid if: 90xxxxxxx} \
-   address: Location {Valid if: type = location} \
-   permanentAddress: Location {Valid if: type = location} \
-   schools:[[Schools](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/School-Schema): mongoose.ObjectID] \
-   departments: [[Department](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Department-Schema): mongoose.ObjectID]
-   advisorFor: [[Students](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Student-Schema): mongoose.ObjectID] \
-   createdResources:[[Resource](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Resource-Schema): mongoose.ObjectID] \
-   createdEvents:[[Event](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Event-Schema): mongoose.ObjectID] \
-} 
-
-# Methods
+{  \
+  schoolStaffID: { type: String , required: true}, \
+  birthdate: { type: Date }, \
+  address: { type: String }, \
+  permanentAddress: { type: String}, \
+  advisorFor: [{ type: mongoose.Types.ObjectId, ref: "Student" }], \
+  universityStructure:{ \
+    schools: [{ type: mongoose.Types.ObjectId, ref: "School" }], \
+    department: [{ type: mongoose.Types.ObjectId, ref: "Department" }], \
+    title: [{ type: String }], \
+  }, \
+  engagementPostings: { \
+    careerFair: [{ type: mongoose.Types.ObjectId, ref: "CareerFair" }], \
+    internship: [{ type: mongoose.Types.ObjectId, ref: "Internship" }], \
+    event: [{ type: mongoose.Types.ObjectId, ref: "Event" }], \
+    resource: [{ type: mongoose.Types.ObjectId, ref: "Resource" }], \
+  }, \
+  analytics:{ \
+    accountCreated: { type: Date , default: Date.now}, \
+    lastLogin: { type: Date , default: Date.now}, \
+    lastModified: { type: Date , default: Date.now}, \
+  }, \
+  permissions: { type: mongoose.Types.ObjectId, ref: "Permission" }, \
+  dashboard: { \
+    resources: [{ type: mongoose.Types.ObjectId, ref: "Resource" }], \
+    events: [{ type: mongoose.Types.ObjectId, ref: "Event" }], \
+    announcements: [{ type: mongoose.Types.ObjectId, ref: "Announcement" }], \
+  }, \
+  preferences: { \
+    notifications: { type: Boolean },//expand this later to time, email, phone, ext \
+  }, \
+}  \
+\
+# Methods (/api/user/staff)
+- GET /:schoolStaffID/ - Gets staffs information
+- GET /:schoolStaffID/preferences Gets staffs preferences
+- POST / Creates staff profile(only allowable by admin) - maybe later allow faculty and staff to "request staff profile to be approved by admin?"
+- PATCH `/:schoolStaffID/` Updates Staff information (Admin, This.staff)
+- Delete `/:schoolStaffID/` - Deletes staff
