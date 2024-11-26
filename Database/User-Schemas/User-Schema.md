@@ -18,11 +18,12 @@ staffAccount: [Staff](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Back
 partnerAccount: [IndustryPartner](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Industry-Partner-Schema): mongoose.ObjectID \
 }
 
-# Methods/Controllers (all routes begin with /user)
-- (POST)/createUser - creates a new user account, will default to a student account, will require an @msudenver.edu email(!Needs to be implemented)
-- (POST)/login - will login the user if the credentials are correct, return them an authorization token
-- (Patch)/<uid>/info/photo - Require: authenicated user with either admin or actual user - allow a user to change their profile picture
-- (Patch)/<uid>/info - Allow user to update information such as address
+# Methods/Controllers (/api/user)
+- POST /createUser - creates a new user account, will default to a student account, will require an @msudenver.edu email(!Needs to be implemented)
+- POST /login - will login the user if the credentials are correct, return them an authorization token
+- Patch /<uid>/info/photo - Require: authenicated user with either admin or actual user - allow a user to change their profile picture
+- Patch /<uid>/info - Allow user to update information such as address
 - /students - See [Student-Schema](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Student-Schema)
 - /faculty - See [Faculty-Schema](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Faculty-Schema)
 - /admin - See [Admin-Schema](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Admin-Schema)
+- /
