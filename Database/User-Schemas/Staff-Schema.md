@@ -33,8 +33,8 @@
 }  \
 \
 # Methods (/api/user/staff)
-- GET /:schoolStaffID/ - Gets staffs information
-- GET /:schoolStaffID/preferences Gets staffs preferences
-- POST / Creates staff profile(only allowable by admin) - maybe later allow faculty and staff to "request staff profile to be approved by admin?"
-- PATCH `/:schoolStaffID/` Updates Staff information (Admin, This.staff)
-- Delete `/:schoolStaffID/` - Deletes staff
+- `GET /:schoolStaffID/` - Gets staffs information
+- `GET /:schoolStaffID/preferences` Gets staffs preferences
+- `POST /` Creates staff profile(only allowable by admin) - maybe later allow faculty and staff to "request staff profile to be approved by admin?"
+- `PATCH /:schoolStaffID/` Updates Staff information (Admin, This.staff)
+- `Delete /:schoolStaffID/` - Deletes staff

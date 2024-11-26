@@ -48,8 +48,8 @@
 } \
  \
 # Methods (/api/users/students/)
-- GET /:schoolStudentID - gets information about the student by their student ID. (Should only allow to be ran by admin, faculty(who teach a class of theirs), staff(who are advisors to student))
-- GET/:schoolStudentID/preferences - gets all preferences of the student (should only be accessible by student) 
-- POST / - Create a new student
-- Patch /:schoolStudentID - Update students information
-- Patch /:schoolStudentID/preferences - update students preferences
+- `GET /:schoolStudentID` - gets information about the student by their student ID. (Should only allow to be ran by admin, faculty(who teach a class of theirs), staff(who are advisors to student))
+- `GET/:schoolStudentID/preferences` - gets all preferences of the student (should only be accessible by student) 
+- `POST /` - Create a new student
+- `Patch /:schoolStudentID` - Update students information
+- `Patch /:schoolStudentID/preferences` - update students preferences
