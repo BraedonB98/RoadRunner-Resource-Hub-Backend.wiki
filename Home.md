@@ -13,13 +13,13 @@
 - [Degree Program](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Degree-Program-Schema)
 - [Permission](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Perrmission-Schema)
 
-# Sub-User Schemas
+# User-Item Schemas
 - [Portfolio](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Portfolio-Schema)
 - [Resumes](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Resume-Schema)
 - [Attendance](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Attendance-Schema)
 - [Skill](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Skills-Schema)
 
-# Career Objects
+# Career Schemas
 - [Job](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Job-Schema)
 - [Experiential Learning](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Experiential-Learning-Schema)
 - [Internship](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Internship-Schema)
@@ -28,30 +28,28 @@
 - [Interview](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Interview-Schema)
 - [Mentorship](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Mentorship-Schema)
 
-# Extra Curricular Objects
+# Extra Curricular Schemas
 - [Club](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Club)
 
-# Event Objects
+# Event Schemas
 - [Event](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Event-Schema)
 - [Career Fair](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Career-Fair-Schema)
 - [Workshop](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Workshop-Schema)
 
-# University Structure
+# University Structure Schemas
 - [Department](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Department-Schema)
 - [Course](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Course-Schema)
 - [School](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/School-Schema)
 - [Semester](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Semester-Schema)
-- [Research ](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Research-Schema)
-- [Exam](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Exam-Schema)
 
-# Resource Objects
+# Resource Schemas
 - [Internal-Resource](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Internal-Resource-Schema)
 - [External-Resource](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/External-Resource-Schema)
 
-# Campus Organization Objects
+# Campus Schemas
 - [Campus](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Campus-Schema)
 - [Building](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Building-Schema)
 - [Classroom](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Classroom-Schema)
 
 # Analytics
-- [Custom Reports](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Report-Schema)
+- [Custom Reports](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Custom-Report-Schema)
