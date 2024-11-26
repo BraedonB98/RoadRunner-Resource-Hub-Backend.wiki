@@ -2,7 +2,7 @@
 <pre>
 {
   title: { type: String },
-  qualifications: [{ type: mongoose.Types.ObjectId, ref: "Qualification" }], //Example: bachelors in accounting, CPA License, ext
+  qualifications: [{ type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Qualification-Schema" title="Qualification-Schema">Qualification</a>" }], //Example: bachelors in accounting, CPA License, ext
   industry: { type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Industry-Schema" title="Industry-Schema">Industry</a>", required: true }, //Example:Construction, HealthCare,ext
   employer: { type: mongoose.Types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Employer-Schema" title="Employer-Schema">Employer</a>", required: true }, //Example: Google, Microsoft, ext
   address: { type: mongoose.types.ObjectId, ref: "<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Location-Schema" title="Location-Schema">Location</a>" }, \
