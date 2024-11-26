@@ -1,22 +1,24 @@
 # Object
-{ \
-firstName: String \
-middleName: String \
-lastName: String \
-username: String \
-preferredName: String\
-gender: String\
-pronouns: String\
-imageUrl: String \
-email: String \
-phoneNumber: String \
-password: Password \
-studentAccount: [Student](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Student-Schema): mongoose.ObjectID \
-facultyAccount: [Faculty](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Faculty-Schema): mongoose.ObjectID \
-adminAccount: [Admin](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Admin-Schema): mongoose.ObjectID \
-staffAccount: [Staff](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Staff-Schema): mongoose.ObjectID \
-partnerAccount: [IndustryPartner](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Industry-Partner-Schema): mongoose.ObjectID \
+```
+{ 
+    firstName: String 
+    middleName: String 
+    lastName: String 
+    username: String 
+    preferredName: String
+    gender: String
+    pronouns: String
+    imageUrl: String 
+    email: String 
+    phoneNumber: String 
+    password: Password 
+    studentAccount: [Student](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Student-Schema): mongoose.ObjectID 
+    facultyAccount: [Faculty](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Faculty-Schema): mongoose.ObjectID 
+    adminAccount: [Admin](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Admin-Schema): mongoose.ObjectID 
+    staffAccount: [Staff](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Staff-Schema): mongoose.ObjectID 
+    partnerAccount: [IndustryPartner](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Industry-Partner-Schema): mongoose.ObjectID 
 }
+```
 
 # Methods/Controllers (/api/user)
 - `POST /createUser` - creates a new user account, will default to a student account, will require an @msudenver.edu email(!Needs to be implemented)
