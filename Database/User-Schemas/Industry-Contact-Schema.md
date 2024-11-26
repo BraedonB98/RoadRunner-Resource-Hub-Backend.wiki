@@ -1,7 +1,7 @@
 # Object
 {
   title: { type: String },
-  qualifications: [{ type: mongoose.Types.ObjectId, ref: "Qualification" }], //[Example:](##bachelors in accounting)
+  qualifications: [{ type: mongoose.Types.ObjectId, ref: "Qualification" }], //[Example](## "bachelors in accounting")
   industry: { type: mongoose.Types.ObjectId, ref: "Industry", required: true },
   employer: { type: mongoose.Types.ObjectId, ref: "Employer", required: true },
   address: { type: String },
