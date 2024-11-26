@@ -1,5 +1,5 @@
 # Object
-```
+<pre>
 { 
   username: { type: String , required: true, unique: true},  
   schoolStudentID: { type: String , required: true}, 
@@ -7,7 +7,7 @@
   address: { type: mongoose.types.ObjectId, ref: "Location" }, 
   permanentAddress: { type: mongoose.types.ObjectId, ref: "Location" }, 
   alumni: { type: Boolean , required: true}, 
-  advisors: [{ type: mongoose.Types.ObjectId, ref: "([`Staff`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Staff-Schema))" }], 
+  advisors: [{ type: mongoose.Types.ObjectId, ref: "'<a href="https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Staff-Schema" title="Staff-Schema">Staff</a>';" }], 
   academicDetails: { 
     majors: [{ type: mongoose.Types.ObjectId, ref: "[`Major`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Major-Schema)" }], 
     minors: [{ type: mongoose.Types.ObjectId, ref: "[`Minor`](https://github.com/BraedonB98/RoadRunner-Resource-Hub-Backend/wiki/Minor-Schema)" }], 
@@ -51,7 +51,7 @@
     notifications: { type: Boolean },//expand this later to time, email, phone, ext 
   }, 
 } 
-```
+</pre>
  
 # Methods (/api/users/students/)
 - `GET /:schoolStudentID` - gets information about the student by their student ID. (Should only allow to be ran by admin, faculty(who teach a class of theirs), staff(who are advisors to student))
